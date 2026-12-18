@@ -1482,15 +1482,15 @@
    },
    {
     "nome": "150 g",
-    "prezzo": 30.0
+    "prezzo": 40.9
    },
    {
     "nome": "400 g",
-    "prezzo": 62.0
+    "prezzo": 106.9
    },
    {
     "nome": "1 kg",
-    "prezzo": 130.0
+    "prezzo": 264.9
    }
   ],
   "effetto": "",
@@ -1536,19 +1536,19 @@
   "formati": [
    {
     "nome": "54 g",
-    "prezzo": 16.99
+    "prezzo": 16.79
    },
    {
     "nome": "150 g",
-    "prezzo": 30.99
+    "prezzo": 42.95
    },
    {
     "nome": "400 g",
-    "prezzo": 64.0
+    "prezzo": 112.25
    },
    {
     "nome": "1 kg",
-    "prezzo": 140.0
+    "prezzo": 278.15
    }
   ],
   "effetto": "",
@@ -1593,19 +1593,19 @@
   "formati": [
    {
     "nome": "54 g",
-    "prezzo": 17.99
+    "prezzo": 17.63
    },
    {
     "nome": "150 g",
-    "prezzo": 34.99
+    "prezzo": 45.1
    },
    {
     "nome": "400 g",
-    "prezzo": 65.0
+    "prezzo": 117.86
    },
    {
     "nome": "1 kg",
-    "prezzo": 150.0
+    "prezzo": 292.06
    }
   ],
   "effetto": "",
@@ -1647,19 +1647,19 @@
   "formati": [
    {
     "nome": "54 g",
-    "prezzo": 18.5
+    "prezzo": 18.51
    },
    {
     "nome": "150 g",
-    "prezzo": 34.0
+    "prezzo": 47.36
    },
    {
     "nome": "400 g",
-    "prezzo": 70.0
+    "prezzo": 123.75
    },
    {
     "nome": "1 kg",
-    "prezzo": 150.0
+    "prezzo": 306.66
    }
   ],
   "effetto": "",
