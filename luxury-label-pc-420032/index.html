@@ -845,10 +845,10 @@ html.blocca:has(#filtri.aperto) .velo-ombra{z-index:44}
 #pagina>.fascia-cat{position:relative;z-index:1;width:100%;max-width:1920px;aspect-ratio:2/1;background:#fff;color:#000;clip-path:inset(0 0 -120px 0)}
 .fascia-cat.fc-o{z-index:2}
 .fc-fondo{position:absolute;top:0;bottom:0;width:38.55%;height:100%;object-fit:cover;display:block}
-.fc-o .fc-fondo{left:0;background:#D8C8A2 url(img/fascia-vinile.webp) 50% 50%/cover no-repeat}
+.fc-o .fc-fondo{left:0;background:#E0D8C8 url(img/fascia-vinile-ombra.webp) 50% 50%/cover no-repeat}
 .fc-g .fc-fondo{right:0}
 .fc-pezzo{position:absolute;display:block;height:auto;pointer-events:none}
-.fc-o .fc-pezzo{left:24.33%;top:14.4%;width:21.5%;transform:rotate(-14.3deg);transform-origin:50% 50%}
+.fc-o .fc-pezzo{left:30.035%;top:17.36%;width:17.812%;filter:drop-shadow(0 .28vw .55vw rgba(58,48,36,.30))}
 .fc-g .fc-pezzo{left:44.8%;top:22.9%;width:36.8%}
 .fc-testo{position:absolute;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;align-items:flex-start;gap:clamp(24px,3.06vw,56px)}
 .fc-o .fc-testo{left:56.88%;width:38.9%;top:14.3%;transform:none}
@@ -886,6 +886,11 @@ html.blocca:has(#filtri.aperto) .velo-ombra{z-index:44}
 /* L 22/12 notte: «I tuoi momenti» 720x450, tagliata in modo che si vedano interi tutti i gioielli (due anelli, ciondolo, orecchini) */
 #pagina .blocco-f .blocco-foto,#pagina .blocco-f .ombra{aspect-ratio:720/450}
 #pagina .blocco-f .blocco-foto{object-position:50% 48.6%}
+/* Cormorant Light nei titoli grandi della home al computer (L 23/12): famiglia a parte «Cormorant PC», così il telefono e le altre pagine restano col peso di prima */
+@font-face{font-family:'Cormorant PC';font-style:normal;font-weight:300;font-display:swap;src:url(font/cormorant-garamond-latin-300-normal.woff2) format('woff2')}
+@font-face{font-family:'Cormorant PC';font-style:normal;font-weight:400;font-display:swap;src:url(font/cormorant-garamond-latin-400-normal.woff2) format('woff2')}
+#pagina.p-home :is(.eroe h1,.impegno h2,.arrivi h2,.orari h2,.fc-testo h2,.blocco-video .blocco-testo h2){font-family:'Cormorant PC','Cormorant Garamond',Georgia,serif;font-weight:300}
+#pagina.p-home .blocco-d .servizi b{font-family:'Cormorant PC','Cormorant Garamond',Georgia,serif;font-weight:400}
 /* PC 2 · fasce con video o foto (L 22/12 18:15 «vanno tagliate in orizzontale»): D lente, E valutazione, F rivista. Fascia scura divisa a metà:
    da una parte il video o la foto in orizzontale 4:3, dall'altra il testo. Zig-zag: D ed F col media a sinistra, E a destra. D ed E usano file
    già tagliati in orizzontale (lente-pc, valuta-pc: nella E il taglio segue le mani). Sopra i 1.920 px la fascia resta piena e il gruppo sta al centro */

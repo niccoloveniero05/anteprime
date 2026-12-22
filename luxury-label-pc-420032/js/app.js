@@ -842,7 +842,7 @@
   function fasciaCat(k, via, titolo) {
     var x = FASCE_CAT[k][lingua] || FASCE_CAT[k].es, o = k === 'o';
     return '<section class="fascia-cat fc-' + k + '">' + (o ? '<div class="fc-fondo"></div>' : '<img class="fc-fondo" src="img/fascia-raso.jpg" alt="">') +
-      '<img class="fc-pezzo" src="img/' + (o ? 'fascia-orologio' : 'fascia-anello') + '.webp" width="' + (o ? '1500' : '1360') + '" height="' + (o ? '1752' : '1024') + '" alt="">' +
+      '<img class="fc-pezzo" src="img/' + (o ? 'fascia-orologio-13464' : 'fascia-anello') + '.webp" width="' + (o ? '896' : '1360') + '" height="' + (o ? '1536' : '1024') + '" alt="">' +
       '<div class="fc-testo"><h2>' + esc(titolo) + '</h2><p>' + esc(x[0]) + '</p><a href="#/' + via + '">' + esc(x[1]) + '</a></div></section>';
   }
   function home(t) {
