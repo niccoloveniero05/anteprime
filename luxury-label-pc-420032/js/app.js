@@ -871,9 +871,11 @@
     // 20/12 sera (Luca): tutti i servizi del laboratorio come nella pagina Laboratorio, senza frecce e senza link; scendono uno dopo l'altro (scaletta)
     // 20/12 (Luca, come Piaget): niente scritta sopra il titolo, testo e link sopra il video; il link del D porta per ora al Laboratorio (la pagina dei dettagli si fa dopo)
     // 20/12 (Luca): i dettagli restano nella home: sotto il video D i 6 servizi a scaletta, fermi come gli orari, e il video E ci scorre sopra
-    h += bloccoVideo('D|Lente', '', TH().d[0], TH().d[1]);
-    h += '<div class="stacco"><section class="sez fermo lab-home"><ul class="servizi scaletta">' + B.lab.servizi.map(function (z) { return '<li><b>' + esc(z[0]) + '</b><span>' + esc(z[1]) + '</span></li>'; }).join('') + '</ul></section>' +
-      bloccoVideo('E|Valutazione', '', B.vendi.titolo, FRASE_VENDI[LINGUE.indexOf(lingua)] || FRASE_VENDI[0], '#/vender', B.hero.b2) + '</div>';
+
+    var elServizi = '<ul class="servizi scaletta">' + B.lab.servizi.map(function (z) { return '<li><b>' + esc(z[0]) + '</b><span>' + esc(z[1]) + '</span></li>'; }).join('') + '</ul>';
+    h += bloccoVideo('D|Lente', '', TH().d[0], TH().d[1], '', '', false, pc ? elServizi : '');
+    h += (pc ? '' : '<div class="stacco"><section class="sez fermo lab-home">' + elServizi + '</section>') +
+      bloccoVideo('E|Valutazione', '', B.vendi.titolo, FRASE_VENDI[LINGUE.indexOf(lingua)] || FRASE_VENDI[0], '#/vender', B.hero.b2) + (pc ? '' : '</div>');
     // F «Chi siamo»: dal 20/12 sera a tutto schermo come gli altri blocchi (prima era la pagina da rivista con il logo)
     h += rivista(B, x);
     // 20/12 (Luca): via la sezione Gioielli (quadro G, testo, fila) e la sezione Servizi
@@ -1010,7 +1012,7 @@
   ];
   function orari(B) {
     var o = ORARI[lingua] || ORARI.es;
-    return '<section class="orari"><h2>' + esc(o.t) + '</h2><dl>' +
+    return '<section class="orari">' + (PC() ? '<img class="orari-foto" src="img/benvenuto-boutique.jpg" alt="" loading="lazy">' : '') + '<h2>' + esc(o.t) + '</h2><dl>' +
       o.g.map(function (g, i) { return '<dt>' + esc(g) + '</dt><dd>' + (ORE[i] || esc(o.c)) + '</dd>'; }).join('') + '</dl>' +
       '<p class="indirizzo">' + esc(B.negozio.indirizzo) + '</p></section>';
   }
@@ -1022,11 +1024,11 @@
   var VIDEO_BLOCCHI = { D: 'lente', E: 'valuta' }; // 20/12 (Luca): D = D2, video-10 da 10 s, lente all'occhio; E = video-09 da 8 a 14,2 s, prende l'orologio e lo esamina; finisce su un'inquadratura ferma
   // versione per computer (passo 2, SPEC 4.4): al computer la classe con la lettera (blocco-b, blocco-d, blocco-e; la F ha già blocco-f)
   // dice da che parte sta il video nelle fasce a zig-zag; al telefono la sezione resta com'era
-  function bloccoVideo(nome, occhiello, titolo, testo, link, testoLink, esterno) {
+  function bloccoVideo(nome, occhiello, titolo, testo, link, testoLink, esterno, sotto) {
     var lett = nome.split('|')[0], fotoB = FOTO_BLOCCHI[lett], vidB = VIDEO_BLOCCHI[lett];
-    return '<section class="blocco-video' + (vidB ? ' con-video' : '') + (PC() ? ' blocco-' + lett.toLowerCase() : '') + '">' + (vidB ? video(vidB + (PC() ? '-pc' : ''), 'blocco-foto') : fotoB ? '<img class="blocco-foto" src="' + fotoB + '" alt="" loading="lazy">' : segnaposto(lett, nome.split('|')[1])) + '<div class="blocco-velo"></div><div class="blocco-testo">' +
+    return '<section class="blocco-video' + (vidB ? ' con-video' : '') + (PC() ? ' blocco-' + lett.toLowerCase() : '') + '">' + (vidB ? video(vidB + (PC() && lett !== 'D' ? '-pc' : ''), 'blocco-foto') : fotoB ? '<img class="blocco-foto" src="' + fotoB + '" alt="" loading="lazy">' : segnaposto(lett, nome.split('|')[1])) + '<div class="blocco-velo"></div><div class="blocco-testo">' +
       (occhiello ? '<p class="etichetta">' + esc(occhiello) + '</p>' : '') + '<h2>' + esc(titolo) + '</h2>' + (testo ? '<p>' + esc(testo) + '</p>' : '') +
-      (link ? '<a class="link-chiaro" href="' + link + '"' + (esterno ? ' target="_blank" rel="noopener"' : '') + '>' + esc(testoLink) + '</a>' : '') + '</div></section>';
+      (link ? '<a class="link-chiaro" href="' + link + '"' + (esterno ? ' target="_blank" rel="noopener"' : '') + '>' + esc(testoLink) + '</a>' : '') + (sotto || '') + '</div></section>';
   }
   function carta(media, occhiello, titolo, testo, link, testoLink, esterno) {
     return '<article class="carta">' + media + '<div class="carta-velo"></div><div class="carta-testo"><p class="etichetta">' + esc(occhiello) + '</p><h2>' + esc(titolo) + '</h2><p>' + esc(testo) + '</p>' +
