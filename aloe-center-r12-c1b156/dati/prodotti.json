@@ -1420,7 +1420,6 @@
    "100 ml": "img/p/gjubjaloe-1.webp",
    "250 ml": "img/p/gjubjaloe-1.webp",
    "500 ml": "img/p/gjubjaloe-1.webp",
-   "700 ml": "img/p/gjubjaloe-1.webp",
    "1000 ml": "img/p/gjubjaloe-1.webp"
   },
   "formati": [
@@ -1434,15 +1433,11 @@
    },
    {
     "nome": "500 ml",
-    "prezzo": 140.0
-   },
-   {
-    "nome": "700 ml",
-    "prezzo": 170.0
+    "prezzo": 160.0
    },
    {
     "nome": "1000 ml",
-    "prezzo": 250.0
+    "prezzo": 300.0
    }
   ],
   "effetto": "L' Elisir Lunga Vita Gjubjaloe è l'estratto di Aloe Arborescens ed ha tutte le proprietà salubri come da pianta fresca. Svolge la sua eccellente azione favorendo le fisiologiche difese dell'organismo contro le aggressioni esterne . Pro-energetico ad effetto tonico adattogeno .",
@@ -1496,7 +1491,9 @@
   "effetto": "",
   "intro": [
    "Caffè Plus Café Original è il primo autentico Caffè all'Aloe: miscela Arabica al 100% e il principio attivo dell'Aloe Arborescens, estratto in 9 anni di lavorazione. Ha il gusto originale del vero caffè, e l'Aloe Code ne esalta l'aroma e il carattere.",
-   "Caratteristiche: gusto morbido, aromatico, equilibrato e rotondo.",
+   "Un sorso morbido e armonioso, in cui la ricchezza aromatica dell'Arabica incontra la delicatezza dell'Aloe. Un gusto rotondo che avvolge il palato e lascia una piacevole sensazione di freschezza.",
+   "Aroma: tostato, delicatamente vegetale.",
+   "Note gustative: cacao, caffè tostato e leggere sfumature vegetali.",
    "Benefici: gastroprotettivo, equilibra il pH dello stomaco, non crea tachicardia, purificante.",
    "A cosa serve: al rito del caffè di ogni giorno. Si prepara con la classica moka, come sempre.",
    "100% naturale: certificato biologico. Nessun conservante, nessun colorante: solo caffè tostato e Aloe Code.",
@@ -1513,7 +1510,13 @@
   "modalita": "Da utilizzare con la classica Moka per una preparazione tradizionale. In alternativa lasciare in infusione in acqua bollente.",
   "avvertenze": "",
   "registro": "",
-  "bio": true
+  "bio": true,
+  "copertine": [
+   [
+    "img/p/caffe-all-aloe-larga.webp",
+    "larga"
+   ]
+  ]
  },
  {
   "id": "caffe-cardamomo",
@@ -1554,7 +1557,9 @@
   "effetto": "",
   "intro": [
    "Caffè Plus Café Esclusive: caffè Arabica bio gourmet monorigine del Sud America, originale cardamomo indiano e il principio attivo dell'Aloe Arborescens, estratto in 9 anni di lavorazione.",
-   "Caratteristiche: gusto leggero, aromatico, leggermente speziato.",
+   "L'eleganza dell'Arabica incontra il profumo esotico del cardamomo indiano. Un sorso sorprendente, dalle sfumature speziate e dal finale fresco e aromatico, capace di trasportare i sensi verso Oriente.",
+   "Aroma: speziato, balsamico e agrumato.",
+   "Note gustative: cardamomo verde, spezie orientali e sfumature agrumate.",
    "Benefici: supporto alla digestione, effetto purificante, più digeribile, azione equilibrante sul sistema nervoso.",
    "A cosa serve: a un caffè diverso dal solito, che profuma di spezie già dalla moka.",
    "100% naturale: certificato biologico. Nessun conservante, nessun colorante: solo caffè tostato, Aloe Code e cardamomo.",
@@ -1570,7 +1575,13 @@
   "modalita": "Da utilizzare con la classica Moka per una preparazione tradizionale. In alternativa lasciare in infusione in acqua bollente.",
   "avvertenze": "",
   "registro": "",
-  "bio": true
+  "bio": true,
+  "copertine": [
+   [
+    "img/p/caffe-cardamomo-larga.webp",
+    "larga"
+   ]
+  ]
  },
  {
   "id": "chay-coffee",
@@ -1611,7 +1622,9 @@
   "effetto": "",
   "intro": [
    "Caffè Plus Café Premium: caffè Arabica bio gourmet monorigine del Sud America, puro tè nero Ceylon e il principio attivo dell'Aloe Arborescens, estratto in 9 anni di lavorazione.",
-   "Caratteristiche: aroma intenso, corpo pieno, leggermente amaro, profilo aromatico complesso.",
+   "Un incontro audace tra il carattere del caffè Arabica e la profondità del tè nero Ceylon. Un gusto intenso e strutturato, impreziosito da una piacevole nota amara e da un finale lungo e deciso.",
+   "Aroma: tostato, maltato e avvolgente.",
+   "Note gustative: tè nero Ceylon, cacao amaro e sfumature tanniche.",
    "Benefici: effetto energizzante, drenante e depurativo, più digeribile grazie all'aloe, stimolo naturale.",
    "A cosa serve: a chi vuole vivere un'esperienza unica, avvolta da sapori e aromi orientali, accompagnati dalla giusta intensità del caffè.",
    "100% naturale: certificato biologico. Nessun conservante, nessun colorante: solo caffè tostato, Aloe Code e tè.",
@@ -1628,7 +1641,13 @@
   "modalita": "Da utilizzare con la classica Moka per una preparazione tradizionale. In alternativa lasciare in infusione in acqua bollente.",
   "avvertenze": "",
   "registro": "",
-  "bio": true
+  "bio": true,
+  "copertine": [
+   [
+    "img/p/chay-coffee-larga.webp",
+    "larga"
+   ]
+  ]
  },
  {
   "id": "chay-coffee-cardamomo",
@@ -1665,7 +1684,9 @@
   "effetto": "",
   "intro": [
    "Caffè Plus Café Top Premium: caffè Arabica bio gourmet monorigine del Sud America, puro tè nero Ceylon, originale cardamomo indiano e il principio attivo dell'Aloe Arborescens, estratto in 9 anni di lavorazione.",
-   "Caratteristiche: miscela aromatica, speziata, profonda e avvolgente, equilibrio tra caffè, tè e spezie.",
+   "Un viaggio attraverso culture e tradizioni aromatiche. La profondità del tè nero, l'eleganza dell'Arabica e la freschezza del cardamomo si fondono in un'esperienza ricca di contrasti, dal finale speziato e sorprendentemente avvolgente.",
+   "Aroma: caldo, speziato e balsamico.",
+   "Note gustative: tè nero, cardamomo, cacao e sfumature agrumate.",
    "Benefici: digestivo, energizzante, depurativo, effetto equilibrante sul sistema nervoso, esperienza multisensoriale.",
    "A cosa serve: a chi vuole bere una bevanda unica, avvolta da sapori e aromi speziati, accompagnati dall'intensità del caffè.",
    "100% naturale: certificato biologico. Nessun conservante, nessun colorante: solo caffè tostato, Aloe Code, tè e cardamomo.",
@@ -1873,7 +1894,8 @@
   "modalita": "Gustare almeno 2/3 g.",
   "avvertenze": "",
   "registro": "",
-  "bio": true
+  "bio": true,
+  "esaurito": true
  },
  {
   "id": "cioccolato-70",
@@ -1889,25 +1911,26 @@
   "formati": [
    {
     "nome": "30 g",
-    "prezzo": 13.99
+    "prezzo": 14.9
    },
    {
     "nome": "40 g",
-    "prezzo": 14.99
+    "prezzo": 18.9
    },
    {
     "nome": "50 g",
-    "prezzo": 16.0
+    "prezzo": 22.9
    },
    {
     "nome": "60 g",
-    "prezzo": 17.0
+    "prezzo": 25.9
    }
   ],
   "effetto": "",
   "intro": [
-   "Prodotto unicamente in tutto il mondo solo da Aloe Center. Realizzato con cioccolato fondente di qualità superiore e Aloe biologica coltivata e lavorata direttamente da noi.",
-   "Gusto: intenso, deciso e persistente. Il 70% fondente esalta l'aroma puro del cacao con una struttura forte e raffinata; il finale è pulito, elegante e appagante.",
+   "Prodotto unicamente in tutto il mondo solo da Aloe Center. Realizzato con cioccolato fondente di qualità superiore e Aloe biologica coltivata e lavorata direttamente da noi. Un connubio perfetto di raffinatezza e benefiche proprietà naturali, per un'esperienza di gusto senza pari. Con Aloe Center solo la Top Premium Quality.",
+   "Proprietà: il cioccolato all'aloe fondente al 70% è un prodotto ad alto contenuto di cacao, arricchito con Aloe Arborescens biologica, che contribuisce al benessere digestivo, all'azione purificante e al naturale equilibrio dell'organismo. Un fondente funzionale, pensato per un consumo consapevole.",
+   "Gusto: intenso, deciso e persistente. Il 70% fondente esalta l'aroma puro del cacao con una struttura forte e raffinata, ideale per chi ama i sapori autentici e profondi. Il finale è pulito, elegante e appagante.",
    "A chi è rivolto: a chi desidera avvicinarsi al cioccolato fondente, a chi cerca un dolce naturale e a chi vuole concedersi un momento di piacere nella vita di tutti i giorni."
   ],
   "ingredienti": [
@@ -1917,7 +1940,17 @@
   "modalita": "Gustare almeno 1/2 g.",
   "avvertenze": "",
   "registro": "",
-  "bio": true
+  "bio": true,
+  "copertine": [
+   [
+    "img/p/cioccolato-70-cop.webp",
+    "quadra"
+   ],
+   [
+    "img/p/cioccolato-70-ingredienti.webp",
+    ""
+   ]
+  ]
  },
  {
   "id": "reflusso",
